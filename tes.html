@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Untuk Suamiku ❤️</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      margin-top: 100px;
+    }
+
+    h1 {
+      color: #fff;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      background-color: #ff6b81;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ff4757;
+    }
+
+    .letter {
+      display: none;
+      background: white;
+      padding: 20px;
+      margin: 30px auto;
+      width: 60%;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      animation: fadeIn 1s;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>💌 Untuk Suamiku Tersayang</h1>
+    <button onclick="showLetter()">Buka Surat</button>
+
+    <div class="letter" id="letter">
+      <h2>Hai Sayang ❤️</h2>
+      <p>
+        Aku cuma mau bilang makasih ya…<br><br>
+        Makasih sudah selalu ada, walaupun kadang aku nyebelin 😅<br>
+        Makasih sudah sabar, dan tetap milih aku setiap hari.<br><br>
+        Kamu itu rumah buat aku.<br><br>
+        I love you, selalu ❤️
+      </p>
+    </div>
+  </div>
+
+  <script>
+    function showLetter() {
+      document.getElementById("letter").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
